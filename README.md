@@ -161,9 +161,12 @@ npm run build
 ## AI Tools Used
 
 - **Code0 (CodeZero AI IDE)**:
-  - Reviewed the regex normalization order in `server/src/utils/fingerprint.js` and tested edge cases.
-  - Audited Express security middleware (`helmet`, `cors`, rate limiting) and central error handling in `server/src/middleware/errorMiddleware.js`.
-  - Added and verified unit test cases in `server/tests/fingerprint.test.js`.
-  - Checked React loading, empty, and error states across `client/src/pages/`.
-  - Used inline explanations to walk through the end-to-end request flow for interview preparation.
+ ## AI Tools Used
+
+- **Code0 (CodeZero AI IDE)**:
+  1. **Fingerprinting Review**: Traced `normalizeErrorText` in `server/src/utils/fingerprint.js` to verify regex order and ensure runtime noise is stripped while keeping HTTP status codes.
+  2. **End-to-End Request Flow**: Mapped the full lookup flow from `client/src/pages/LookupPage.jsx` through Express routes, `server/src/services/errorService.js`, and MongoDB.
+  3. **Security & Error Handling Audit**: Reviewed `helmet`, `cors`, rate limiting, payload size limits, JWT verification, and `server/src/middleware/errorMiddleware.js`.
+  4. **Test Coverage Review**: Summarized what `auth.test.js`, `errors.test.js`, `solutions.test.js`, and `fingerprint.test.js` verify using `mongodb-memory-server`.
+  5. **UI & Mobile Check**: Reviewed loading, empty, and error states in `client/src/pages/ErrorDetailPage.jsx`, `StatusState.jsx`, and responsive rules in `client/src/index.css`.
 
