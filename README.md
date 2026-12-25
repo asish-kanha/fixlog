@@ -160,5 +160,10 @@ npm run build
 
 ## AI Tools Used
 
-- **Code0**: _[Fill in how you used Code0]_
+- **Code0 (CodeZero AI IDE)**:
+  - Reviewed the regex normalization order in `server/src/utils/fingerprint.js` and tested edge cases.
+  - Audited Express security middleware (`helmet`, `cors`, rate limiting) and central error handling in `server/src/middleware/errorMiddleware.js`.
+  - Added and verified unit test cases in `server/tests/fingerprint.test.js`.
+  - Checked React loading, empty, and error states across `client/src/pages/`.
+  - Used inline explanations to walk through the end-to-end request flow for interview preparation.
 
